@@ -78,3 +78,6 @@ data/index/
 data/corpus/
 # HF model cache accidentally synced from Drive earlier
 hf_cache/
+
+# ---- Personal (local only) ----
+knowledge_doc.md
